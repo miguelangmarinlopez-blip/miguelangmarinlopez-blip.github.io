@@ -1,0 +1,218 @@
+/* ============================================================
+   Borcelle Barbería Premium — custom.css
+   Estilos complementarios al tema Lux de Bootswatch
+   ============================================================ */
+
+/* ---------- Variables de marca ---------- */
+:root {
+  --borcelle-dark:   #1a1a1a;
+  --borcelle-gold:   #c9a96e;
+  --borcelle-cream:  #f5f0ea;
+  --borcelle-mid:    #6b6b6b;
+}
+
+/* ---------- Tipografía global ---------- */
+body {
+  letter-spacing: 0.01em;
+}
+
+/* ---------- Navbar ---------- */
+.navbar-brand img {
+  /* sin filtro: se muestra el logo tal cual */
+}
+.navbar-dark .navbar-nav .nav-link {
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.82rem;
+}
+.navbar-dark .navbar-nav .nav-link:hover {
+  color: var(--borcelle-gold) !important;
+}
+
+/* ---------- Hero ---------- */
+.hero-section {
+  background-image: url('img/banner.jpg');
+  background-size: cover;
+  background-position: center 30%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+.hero-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(0,0,0,0.72) 0%, rgba(0,0,0,0.38) 100%);
+}
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+.hero-eyebrow {
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+  color: var(--borcelle-gold);
+}
+.hero-title {
+  font-size: clamp(2.8rem, 7vw, 5.5rem);
+  font-weight: 300;
+  line-height: 1.05;
+  color: #fff;
+}
+.hero-title strong {
+  font-weight: 700;
+  display: block;
+}
+.hero-subtitle {
+  color: rgba(255,255,255,0.72);
+  font-size: 1.1rem;
+  max-width: 480px;
+}
+.gold-rule {
+  width: 48px;
+  height: 2px;
+  background: var(--borcelle-gold);
+  margin: 1.5rem 0;
+}
+
+/* ---------- Sección intro galería ---------- */
+.section-eyebrow {
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  color: var(--borcelle-gold);
+}
+.section-title {
+  font-weight: 300;
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+}
+.section-title strong { font-weight: 700; }
+
+/* ---------- Tarjetas de barbería ---------- */
+.barber-card {
+  overflow: hidden;
+  border: none;
+}
+.barber-card img {
+  transition: transform 0.55s ease;
+  height: 320px;
+  object-fit: cover;
+  width: 100%;
+}
+.barber-card:hover img {
+  transform: scale(1.04);
+}
+.barber-card .card-body {
+  background: var(--borcelle-dark);
+  color: #fff;
+  padding: 1.5rem;
+}
+
+/* ---------- Sección oscura (About strip) ---------- */
+.dark-strip {
+  background: var(--borcelle-dark);
+  color: #fff;
+}
+.dark-strip .section-eyebrow { color: var(--borcelle-gold); }
+.stat-number {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--borcelle-gold);
+  line-height: 1;
+}
+.stat-label {
+  font-size: 0.8rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.55);
+}
+
+/* ---------- Servicios / Tabs ---------- */
+.nav-tabs .nav-link {
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.82rem;
+}
+.service-icon {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+}
+
+/* Tarjetas de iconos en servicios — fondo oscuro para que se vean los iconos */
+.icon-card {
+  background: var(--borcelle-dark);
+  border: 1px solid rgba(201,169,110,0.25) !important;
+  border-radius: 8px;
+  transition: border-color 0.25s, transform 0.25s;
+}
+.icon-card:hover {
+  border-color: var(--borcelle-gold) !important;
+  transform: translateY(-3px);
+}
+.icon-card img {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+}
+.icon-card span {
+  color: rgba(255,255,255,0.75);
+  font-size: .72rem;
+  letter-spacing: .1em;
+}
+
+/* ---------- Tabla de precios ---------- */
+.price-badge {
+  font-weight: 600;
+  color: var(--borcelle-dark);
+}
+
+/* ---------- Hero de páginas internas ---------- */
+.page-hero {
+  background: var(--borcelle-dark);
+  padding: 7rem 0 3.5rem;
+  color: #fff;
+}
+.page-hero .section-eyebrow { color: var(--borcelle-gold); }
+
+/* ---------- Formulario de cita ---------- */
+.form-label {
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.pole-col img {
+  max-width: 90px;
+  opacity: 0.85;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  background: var(--borcelle-dark);
+  color: rgba(255,255,255,0.55);
+}
+footer a { color: rgba(255,255,255,0.55); text-decoration: none; }
+footer a:hover { color: var(--borcelle-gold); }
+.footer-logo { /* sin filtro */ }
+.footer-rule {
+  border-color: rgba(255,255,255,0.12);
+}
+
+/* ---------- Utilidades ---------- */
+.btn-gold {
+  background: var(--borcelle-gold);
+  border-color: var(--borcelle-gold);
+  color: #fff;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-size: 0.82rem;
+}
+.btn-gold:hover {
+  background: #b8924f;
+  border-color: #b8924f;
+  color: #fff;
+}
+.text-gold { color: var(--borcelle-gold) !important; }
+.bg-cream { background: var(--borcelle-cream); }

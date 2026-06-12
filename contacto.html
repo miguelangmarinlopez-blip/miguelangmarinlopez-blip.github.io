@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reservar Cita — Borcelle Barbería Premium</title>
+  <link rel="icon" type="image/x-icon" href="img/favicon.ico">
+  <link rel="stylesheet" href="bootstrap.css" />
+  <link rel="stylesheet" href="custom.css" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="img/Logo_v2.png" alt="Borcelle Logo" height="40">
+      </a>
+      <button class="navbar-toggler" type="button"
+              data-bs-toggle="collapse" data-bs-target="#navbarMain"
+              aria-controls="navbarMain" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="servicios.html">Servicios &amp; Precios</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="contacto.html">Reservar Cita</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="sedesDropdown"
+               role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Nuestras Sedes
+            </a>
+            <ul class="dropdown-menu dropdown-menu-dark" aria-labelledby="sedesDropdown">
+              <li><h6 class="dropdown-header">Elige tu sede</h6></li>
+              <li><a class="dropdown-item" href="#">El Poblado — Medellín</a></li>
+              <li><a class="dropdown-item" href="#">Laureles — Medellín</a></li>
+              <li><a class="dropdown-item" href="#">Centro — Itagüí</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><h6 class="dropdown-header">Elige tu barbero</h6></li>
+              <li><a class="dropdown-item" href="#">Miguel — Master Barber</a></li>
+              <li><a class="dropdown-item" href="#">Diego — Classic Cuts</a></li>
+              <li><a class="dropdown-item" href="#">Sebastián — Fade Specialist</a></li>
+            </ul>
+          </li>
+        </ul>
+        <form class="d-flex" role="search">
+          <input class="form-control form-control-sm me-2" type="search"
+                 placeholder="Buscar servicio…" aria-label="Buscar">
+          <button class="btn btn-outline-light btn-sm" type="submit">Buscar</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+  <!-- /NAVBAR -->
+
+  <!-- ========== PAGE HERO ========== -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-7">
+          <p class="section-eyebrow">Agenda tu visita</p>
+          <h1 class="fw-light text-white mt-1 mb-2" style="font-size:clamp(2rem,5vw,3.2rem);">
+            Reservar <strong>Cita</strong>
+          </h1>
+          <p class="text-white-50">
+            Elige el día, la hora y el servicio que prefieras. Confirmamos tu reserva en menos de una hora.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FORMULARIO ========== -->
+  <section class="py-5 bg-cream">
+    <div class="container">
+      <div class="row g-5 align-items-start">
+
+        <!-- Columna del formulario -->
+        <div class="col-lg-8">
+          <div class="bg-white rounded shadow-sm p-4 p-md-5">
+            <p class="section-eyebrow">Formulario de reserva</p>
+            <h2 class="fw-bold mb-1" style="font-size:1.5rem;">Confirma tus datos</h2>
+            <p class="text-muted small mb-4">
+              Todos los campos son obligatorios. Te contactaremos para confirmar disponibilidad.
+            </p>
+
+            <!-- Formulario horizontal con row/col -->
+            <div class="mb-3 row align-items-center">
+              <label for="nombre" class="col-sm-3 col-form-label form-label">Nombre</label>
+              <div class="col-sm-9">
+                <input type="text" class="form-control" id="nombre"
+                       placeholder="Tu nombre completo" required>
+              </div>
+            </div>
+
+            <div class="mb-3 row align-items-center">
+              <label for="correo" class="col-sm-3 col-form-label form-label">Correo</label>
+              <div class="col-sm-9">
+                <input type="email" class="form-control" id="correo"
+                       placeholder="correo@ejemplo.com" required>
+              </div>
+            </div>
+
+            <div class="mb-3 row align-items-center">
+              <label for="telefono" class="col-sm-3 col-form-label form-label">Teléfono</label>
+              <div class="col-sm-9">
+                <input type="tel" class="form-control" id="telefono"
+                       placeholder="+57 300 000 0000" required>
+              </div>
+            </div>
+
+            <div class="mb-3 row align-items-center">
+              <label for="sede" class="col-sm-3 col-form-label form-label">Sede</label>
+              <div class="col-sm-9">
+                <select class="form-select" id="sede" required>
+                  <option value="" selected disabled>Selecciona una sede…</option>
+                  <option>El Poblado — Medellín</option>
+                  <option>Laureles — Medellín</option>
+                  <option>Centro — Itagüí</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="mb-3 row align-items-center">
+              <label for="barbero" class="col-sm-3 col-form-label form-label">Barbero</label>
+              <div class="col-sm-9">
+                <select class="form-select" id="barbero">
+                  <option value="" selected>Sin preferencia</option>
+                  <option>Miguel — Master Barber</option>
+                  <option>Diego — Classic Cuts</option>
+                  <option>Sebastián — Fade Specialist</option>
+                  <option>Andrés — Beard Expert</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="mb-3 row align-items-center">
+              <label for="servicio" class="col-sm-3 col-form-label form-label">Servicio</label>
+              <div class="col-sm-9">
+                <select class="form-select" id="servicio" required>
+                  <option value="" selected disabled>Elige un servicio…</option>
+                  <optgroup label="Cortes">
+                    <option>Corte Clásico — $25.000</option>
+                    <option>Fade / Degradado — $35.000</option>
+                    <option>Corte + Diseño — $45.000</option>
+                    <option>Corte Infantil — $20.000</option>
+                  </optgroup>
+                  <optgroup label="Barba">
+                    <option>Perfilado de Barba — $20.000</option>
+                    <option>Afeitado con Navaja — $35.000</option>
+                    <option>Arreglo de Bigote — $15.000</option>
+                    <option>Hidratación de Barba — $25.000</option>
+                  </optgroup>
+                  <optgroup label="Paquetes">
+                    <option>Paquete Gentleman — $40.000</option>
+                    <option>Paquete Premium — $75.000</option>
+                  </optgroup>
+                </select>
+              </div>
+            </div>
+
+            <div class="mb-3 row align-items-center">
+              <label for="fecha" class="col-sm-3 col-form-label form-label">Fecha y Hora</label>
+              <div class="col-sm-9">
+                <input type="datetime-local" class="form-control" id="fecha" required>
+              </div>
+            </div>
+
+            <div class="mb-4 row align-items-start">
+              <label for="notas" class="col-sm-3 col-form-label form-label">Notas</label>
+              <div class="col-sm-9">
+                <textarea class="form-control" id="notas" rows="3"
+                          placeholder="Cuéntanos algo especial sobre tu corte, referencias de fotos, alergias, etc."></textarea>
+              </div>
+            </div>
+
+            <div class="mb-3 row">
+              <div class="col-sm-3"></div>
+              <div class="col-sm-9">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="terminos" required>
+                  <label class="form-check-label small" for="terminos">
+                    Acepto la <a href="#" class="text-dark">política de cancelación</a>
+                    y los <a href="#" class="text-dark">términos del servicio</a>.
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <hr class="my-4">
+
+            <!-- Botones de enviar y cancelar -->
+            <div class="row">
+              <div class="col-sm-9 offset-sm-3 d-flex flex-wrap gap-3">
+                <button type="submit" class="btn btn-dark px-5 py-2">
+                  Confirmar Reserva
+                </button>
+                <a href="index.html" class="btn btn-outline-dark px-5 py-2">
+                  Cancelar
+                </a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <!-- /Formulario -->
+
+        <!-- Columna lateral decorativa -->
+        <div class="col-lg-4">
+
+          <!-- Barber pole + info -->
+          <div class="text-center mb-4">
+            <div class="d-flex justify-content-center gap-3 mb-3">
+              <div class="icon-card p-3 d-flex flex-column align-items-center gap-1" style="min-width:72px;">
+                <img src="img/icons8-tijeras-de-peluquero-96.png" alt="Tijeras" style="width:40px;height:40px;object-fit:contain;">
+              </div>
+              <div class="icon-card p-3 d-flex flex-column align-items-center gap-1" style="min-width:72px;">
+                <img src="img/icons8-peluquero-96.png" alt="Peluquero" style="width:40px;height:40px;object-fit:contain;">
+              </div>
+              <div class="icon-card p-3 d-flex flex-column align-items-center gap-1" style="min-width:72px;">
+                <img src="img/icons8-silla-de-peluquero-96.png" alt="Silla" style="width:40px;height:40px;object-fit:contain;">
+              </div>
+            </div>
+            <h4 class="fw-bold">Borcelle</h4>
+            <p class="text-muted small">Barbería Premium · Est. 2026</p>
+          </div>
+
+          <!-- Tarjeta de info -->
+          <div class="card border-0 shadow-sm mb-4">
+            <div class="card-body p-4">
+              <h6 class="text-uppercase small fw-bold mb-3" style="letter-spacing:.1em;">
+                ¿Cómo funciona?
+              </h6>
+              <ol class="list-unstyled mb-0">
+                <li class="d-flex gap-2 mb-3">
+                  <span class="fw-bold text-gold">01</span>
+                  <span class="small text-muted">Completa el formulario con tus datos y preferencias.</span>
+                </li>
+                <li class="d-flex gap-2 mb-3">
+                  <span class="fw-bold text-gold">02</span>
+                  <span class="small text-muted">Te enviamos confirmación a tu correo en menos de una hora.</span>
+                </li>
+                <li class="d-flex gap-2 mb-3">
+                  <span class="fw-bold text-gold">03</span>
+                  <span class="small text-muted">Llega 5 minutos antes de tu cita. ¡Eso es todo!</span>
+                </li>
+              </ol>
+            </div>
+          </div>
+
+          <!-- Horarios -->
+          <div class="card border-0 bg-dark text-white shadow-sm mb-4">
+            <div class="card-body p-4">
+              <h6 class="text-uppercase small fw-bold mb-3" style="letter-spacing:.1em; color:var(--borcelle-gold);">
+                Horarios
+              </h6>
+              <ul class="list-unstyled small mb-0">
+                <li class="d-flex justify-content-between py-1 border-bottom border-secondary">
+                  <span class="text-white-50">Lun – Vie</span>
+                  <span>9:00 – 20:00</span>
+                </li>
+                <li class="d-flex justify-content-between py-1 border-bottom border-secondary">
+                  <span class="text-white-50">Sábado</span>
+                  <span>9:00 – 18:00</span>
+                </li>
+                <li class="d-flex justify-content-between py-1">
+                  <span class="text-white-50">Domingo</span>
+                  <span>10:00 – 15:00</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Política de cancelación -->
+          <div class="alert alert-light border small">
+            <strong>Cancelación gratuita</strong> hasta 2 horas antes de tu cita.
+            Cancelaciones tardías tienen un cargo del 20% del servicio reservado.
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="py-5">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-lg-4">
+          <img src="img/Logo_v2.png" alt="Borcelle" height="36" class="footer-logo mb-3">
+          <p class="small mb-0">
+            Barbería Premium con presencia en Medellín e Itagüí.
+            Tradición, estilo y precisión en cada corte.
+          </p>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="text-white text-uppercase small mb-3" style="letter-spacing:.12em;">Páginas</h6>
+          <ul class="list-unstyled small">
+            <li class="mb-1"><a href="index.html">Inicio</a></li>
+            <li class="mb-1"><a href="servicios.html">Servicios</a></li>
+            <li class="mb-1"><a href="contacto.html">Reservar</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h6 class="text-white text-uppercase small mb-3" style="letter-spacing:.12em;">Horarios</h6>
+          <ul class="list-unstyled small">
+            <li>Lun – Vie: 9:00 – 20:00</li>
+            <li>Sábado: 9:00 – 18:00</li>
+            <li>Domingo: 10:00 – 15:00</li>
+          </ul>
+        </div>
+        <div class="col-lg-3">
+          <h6 class="text-white text-uppercase small mb-3" style="letter-spacing:.12em;">Contacto</h6>
+          <ul class="list-unstyled small">
+            <li>info@borcelle.co</li>
+            <li>+57 310 000 0000</li>
+            <li>Itagüí, Antioquia</li>
+          </ul>
+        </div>
+      </div>
+      <hr class="footer-rule mt-5">
+      <p class="small text-center mb-0">© 2026 Borcelle Barbería Premium. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

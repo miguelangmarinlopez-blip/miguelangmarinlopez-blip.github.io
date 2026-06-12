@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Servicios &amp; Precios — Borcelle Barbería Premium</title>
+  <link rel="icon" type="image/x-icon" href="img/favicon.ico">
+  <link rel="stylesheet" href="bootstrap.css" />
+  <link rel="stylesheet" href="custom.css" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="img/Logo_v2.png" alt="Borcelle Logo" height="40">
+      </a>
+      <button class="navbar-toggler" type="button"
+              data-bs-toggle="collapse" data-bs-target="#navbarMain"
+              aria-controls="navbarMain" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="servicios.html">Servicios &amp; Precios</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contacto.html">Reservar Cita</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="sedesDropdown"
+               role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Nuestras Sedes
+            </a>
+            <ul class="dropdown-menu dropdown-menu-dark" aria-labelledby="sedesDropdown">
+              <li><h6 class="dropdown-header">Elige tu sede</h6></li>
+              <li><a class="dropdown-item" href="#">El Poblado — Medellín</a></li>
+              <li><a class="dropdown-item" href="#">Laureles — Medellín</a></li>
+              <li><a class="dropdown-item" href="#">Centro — Itagüí</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><h6 class="dropdown-header">Elige tu barbero</h6></li>
+              <li><a class="dropdown-item" href="#">Miguel — Master Barber</a></li>
+              <li><a class="dropdown-item" href="#">Diego — Classic Cuts</a></li>
+              <li><a class="dropdown-item" href="#">Sebastián — Fade Specialist</a></li>
+            </ul>
+          </li>
+        </ul>
+        <form class="d-flex" role="search">
+          <input class="form-control form-control-sm me-2" type="search"
+                 placeholder="Buscar servicio…" aria-label="Buscar">
+          <button class="btn btn-outline-light btn-sm" type="submit">Buscar</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+  <!-- /NAVBAR -->
+
+  <!-- ========== PAGE HERO ========== -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-7">
+          <p class="section-eyebrow">Catálogo completo</p>
+          <h1 class="fw-light text-white mt-1 mb-2" style="font-size:clamp(2rem,5vw,3.2rem);">
+            Servicios &amp; <strong>Precios</strong>
+          </h1>
+          <p class="text-white-50">
+            Todo lo que necesitas para verte y sentirte impecable, con precios transparentes y sin sorpresas.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TABS DE SERVICIOS ========== -->
+  <section class="py-5 bg-white">
+    <div class="container">
+
+      <!-- Nav-tabs -->
+      <ul class="nav nav-tabs mb-4" id="serviciosTabs" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button class="nav-link active" id="tab-cortes-btn"
+                  data-bs-toggle="tab" data-bs-target="#tab-cortes"
+                  type="button" role="tab" aria-controls="tab-cortes" aria-selected="true">
+            Cortes de Cabello y Barba
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="tab-precios-btn"
+                  data-bs-toggle="tab" data-bs-target="#tab-precios"
+                  type="button" role="tab" aria-controls="tab-precios" aria-selected="false">
+            Lista de Precios
+          </button>
+        </li>
+      </ul>
+
+      <!-- Contenido de tabs -->
+      <div class="tab-content" id="serviciosTabContent">
+
+        <!-- ── TAB 1: CORTES ── -->
+        <div class="tab-pane fade show active" id="tab-cortes"
+             role="tabpanel" aria-labelledby="tab-cortes-btn">
+
+          <!-- Iconos de los 4 servicios -->
+          <div class="row g-3 mb-5 text-center">
+            <div class="col-6 col-md-3">
+              <div class="icon-card p-4 h-100 d-flex flex-column align-items-center justify-content-center gap-2">
+                <img src="img/icons8-tijeras-de-peluquero-96.png" alt="Corte de cabello">
+                <span class="fw-semibold text-uppercase">Corte Cabello</span>
+              </div>
+            </div>
+            <div class="col-6 col-md-3">
+              <div class="icon-card p-4 h-100 d-flex flex-column align-items-center justify-content-center gap-2">
+                <img src="img/icons8-peluquero-96.png" alt="Afeitado eléctrico">
+                <span class="fw-semibold text-uppercase">Barba &amp; Afeitado</span>
+              </div>
+            </div>
+            <div class="col-6 col-md-3">
+              <div class="icon-card p-4 h-100 d-flex flex-column align-items-center justify-content-center gap-2">
+                <img src="img/icons8-silla-de-peluquero-96.png" alt="Paquetes">
+                <span class="fw-semibold text-uppercase">Paquetes Premium</span>
+              </div>
+            </div>
+            <div class="col-6 col-md-3">
+              <div class="icon-card p-4 h-100 d-flex flex-column align-items-center justify-content-center gap-2">
+                <img src="img/icons8-peluquero-96.png" alt="Barbería Premium">
+                <span class="fw-semibold text-uppercase">Barbería Premium</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="row g-5">
+            <!-- Cortes de Cabello -->
+            <div class="col-md-6">
+              <div class="d-flex align-items-center mb-4 gap-3">
+                <img src="img/icons8-tijeras-de-peluquero-96.png" alt="Corte de cabello" class="service-icon">
+                <div>
+                  <p class="section-eyebrow mb-0">Servicio estrella</p>
+                  <h3 class="fw-bold mb-0" style="font-size:1.6rem;">Cortes de Cabello</h3>
+                </div>
+              </div>
+              <p class="text-muted mb-3">
+                Desde el clásico corte de caballero hasta las técnicas más modernas de fade,
+                undercut y texturizado. Cada corte es personalizado según tu tipo de cabello y
+                estilo de vida.
+              </p>
+              <ul class="list-unstyled">
+                <li class="py-2 border-bottom d-flex justify-content-between">
+                  <span>Corte Clásico</span>
+                  <span class="price-badge">$25.000</span>
+                </li>
+                <li class="py-2 border-bottom d-flex justify-content-between">
+                  <span>Fade / Degradado</span>
+                  <span class="price-badge">$35.000</span>
+                </li>
+                <li class="py-2 border-bottom d-flex justify-content-between">
+                  <span>Corte + Diseño</span>
+                  <span class="price-badge">$45.000</span>
+                </li>
+                <li class="py-2 d-flex justify-content-between">
+                  <span>Corte Infantil (menores 12)</span>
+                  <span class="price-badge">$20.000</span>
+                </li>
+              </ul>
+              <a href="contacto.html" class="btn btn-dark mt-4 px-4">Reservar corte →</a>
+            </div>
+
+            <!-- Barba -->
+            <div class="col-md-6">
+              <div class="d-flex align-items-center mb-4 gap-3">
+                <img src="img/icons8-peluquero-96.png" alt="Afeitado y barba" class="service-icon">
+                <div>
+                  <p class="section-eyebrow mb-0">Grooming premium</p>
+                  <h3 class="fw-bold mb-0" style="font-size:1.6rem;">Barba &amp; Afeitado</h3>
+                </div>
+              </div>
+              <p class="text-muted mb-3">
+                El arte del afeitado clásico con navaja recta, el perfilado milimétrico de barba
+                y tratamientos hidratantes para dejar tu piel en perfectas condiciones.
+              </p>
+              <ul class="list-unstyled">
+                <li class="py-2 border-bottom d-flex justify-content-between">
+                  <span>Perfilado de Barba</span>
+                  <span class="price-badge">$20.000</span>
+                </li>
+                <li class="py-2 border-bottom d-flex justify-content-between">
+                  <span>Afeitado con Navaja</span>
+                  <span class="price-badge">$35.000</span>
+                </li>
+                <li class="py-2 border-bottom d-flex justify-content-between">
+                  <span>Arreglo Bigote</span>
+                  <span class="price-badge">$15.000</span>
+                </li>
+                <li class="py-2 d-flex justify-content-between">
+                  <span>Tratamiento Hidratante Barba</span>
+                  <span class="price-badge">$25.000</span>
+                </li>
+              </ul>
+              <a href="contacto.html" class="btn btn-dark mt-4 px-4">Reservar afeitado →</a>
+            </div>
+          </div>
+
+          <!-- Paquetes combo -->
+          <div class="row mt-5 g-3">
+            <div class="col-12">
+              <p class="section-eyebrow">Combos recomendados</p>
+              <h4 class="fw-bold mb-4">Paquetes Todo Incluido</h4>
+            </div>
+            <div class="col-md-4">
+              <div class="card border shadow-sm h-100 text-center p-4">
+                <div class="mb-3">
+                  <img src="img/icons8-tijeras-de-peluquero-96.png" alt="Paquete Gentleman" style="width:52px;">
+                </div>
+                <h5 class="fw-bold">Gentleman</h5>
+                <p class="text-muted small mb-3">Corte + Perfilado de Barba</p>
+                <div class="stat-number mb-2" style="font-size:2rem;">$40.000</div>
+                <a href="contacto.html" class="btn btn-outline-dark btn-sm mt-auto">Reservar</a>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card border-dark shadow h-100 text-center p-4 bg-dark text-white">
+                <div class="mb-3">
+                  <img src="img/icons8-peluquero-96.png" alt="Paquete Premium" style="width:52px;">
+                </div>
+                <h5 class="fw-bold">Premium</h5>
+                <p class="text-white-50 small mb-3">Corte + Afeitado Clásico + Hidratación</p>
+                <div class="mb-2" style="font-size:2rem; font-weight:700; color:var(--borcelle-gold);">$75.000</div>
+                <a href="contacto.html" class="btn btn-gold btn-sm mt-auto">Reservar</a>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card border shadow-sm h-100 text-center p-4">
+                <div class="mb-3">
+                  <img src="img/icons8-silla-de-peluquero-96.png" alt="Paquete Básico" style="width:52px;">
+                </div>
+                <h5 class="fw-bold">Básico</h5>
+                <p class="text-muted small mb-3">Corte + Arreglo de Cejas</p>
+                <div class="stat-number mb-2" style="font-size:2rem;">$30.000</div>
+                <a href="contacto.html" class="btn btn-outline-dark btn-sm mt-auto">Reservar</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <!-- /TAB 1 -->
+
+        <!-- ── TAB 2: PRECIOS ── -->
+        <div class="tab-pane fade" id="tab-precios"
+             role="tabpanel" aria-labelledby="tab-precios-btn">
+
+          <div class="row mb-4">
+            <div class="col-lg-8">
+              <p class="section-eyebrow">Transparencia total</p>
+              <h3 class="fw-bold">Tarifario Completo 2026</h3>
+              <p class="text-muted">
+                Todos nuestros precios incluyen lavado de cabello y
+                aplicación de productos de acabado. Tarifas vigentes desde enero 2026.
+              </p>
+            </div>
+          </div>
+
+          <!-- Tabla responsive, striped, bordered -->
+          <div class="table-responsive">
+            <table class="table table-striped table-bordered align-middle">
+              <thead class="table-dark">
+                <tr>
+                  <th scope="col">Servicio</th>
+                  <th scope="col">Descripción</th>
+                  <th scope="col">Duración</th>
+                  <th scope="col" class="text-end">Precio</th>
+                  <th scope="col" class="text-center">Acción</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="fw-semibold">Corte Clásico</td>
+                  <td>Tijeras y máquina, cualquier largo</td>
+                  <td>30 min</td>
+                  <td class="text-end price-badge">$25.000</td>
+                  <td class="text-center"><a href="contacto.html" class="btn btn-sm btn-dark">Reservar</a></td>
+                </tr>
+                <tr>
+                  <td class="fw-semibold">Fade / Degradado</td>
+                  <td>High, mid o low fade con acabado preciso</td>
+                  <td>45 min</td>
+                  <td class="text-end price-badge">$35.000</td>
+                  <td class="text-center"><a href="contacto.html" class="btn btn-sm btn-dark">Reservar</a></td>
+                </tr>
+                <tr>
+                  <td class="fw-semibold">Corte + Diseño</td>
+                  <td>Corte a elección con diseño personalizado</td>
+                  <td>60 min</td>
+                  <td class="text-end price-badge">$45.000</td>
+                  <td class="text-center"><a href="contacto.html" class="btn btn-sm btn-dark">Reservar</a></td>
+                </tr>
+                <tr>
+                  <td class="fw-semibold">Corte Infantil</td>
+                  <td>Para menores de 12 años</td>
+                  <td>25 min</td>
+                  <td class="text-end price-badge">$20.000</td>
+                  <td class="text-center"><a href="contacto.html" class="btn btn-sm btn-dark">Reservar</a></td>
+                </tr>
+                <tr>
+                  <td class="fw-semibold">Perfilado de Barba</td>
+                  <td>Contorno y líneas con máquina de precisión</td>
+                  <td>20 min</td>
+                  <td class="text-end price-badge">$20.000</td>
+                  <td class="text-center"><a href="contacto.html" class="btn btn-sm btn-dark">Reservar</a></td>
+                </tr>
+                <tr>
+                  <td class="fw-semibold">Afeitado con Navaja</td>
+                  <td>Afeitado clásico con toalla caliente y navaja</td>
+                  <td>40 min</td>
+                  <td class="text-end price-badge">$35.000</td>
+                  <td class="text-center"><a href="contacto.html" class="btn btn-sm btn-dark">Reservar</a></td>
+                </tr>
+                <tr>
+                  <td class="fw-semibold">Arreglo de Bigote</td>
+                  <td>Perfilado y definición del bigote</td>
+                  <td>15 min</td>
+                  <td class="text-end price-badge">$15.000</td>
+                  <td class="text-center"><a href="contacto.html" class="btn btn-sm btn-dark">Reservar</a></td>
+                </tr>
+                <tr>
+                  <td class="fw-semibold">Hidratación de Barba</td>
+                  <td>Tratamiento con aceites y bálsamos naturales</td>
+                  <td>20 min</td>
+                  <td class="text-end price-badge">$25.000</td>
+                  <td class="text-center"><a href="contacto.html" class="btn btn-sm btn-dark">Reservar</a></td>
+                </tr>
+                <tr>
+                  <td class="fw-semibold">Arreglo de Cejas</td>
+                  <td>Diseño y depilación de cejas masculinas</td>
+                  <td>15 min</td>
+                  <td class="text-end price-badge">$12.000</td>
+                  <td class="text-center"><a href="contacto.html" class="btn btn-sm btn-dark">Reservar</a></td>
+                </tr>
+                <tr class="table-dark">
+                  <td class="fw-bold">Paquete Gentleman</td>
+                  <td>Corte + Perfilado de barba</td>
+                  <td>50 min</td>
+                  <td class="text-end fw-bold text-gold">$40.000</td>
+                  <td class="text-center"><a href="contacto.html" class="btn btn-sm btn-gold">Reservar</a></td>
+                </tr>
+                <tr class="table-dark">
+                  <td class="fw-bold">Paquete Premium</td>
+                  <td>Corte + Afeitado navaja + Hidratación</td>
+                  <td>110 min</td>
+                  <td class="text-end fw-bold text-gold">$75.000</td>
+                  <td class="text-center"><a href="contacto.html" class="btn btn-sm btn-gold">Reservar</a></td>
+                </tr>
+              </tbody>
+              <tfoot>
+                <tr class="table-light">
+                  <td colspan="5" class="small text-muted">
+                    * Precios en pesos colombianos (COP). Incluyen productos de acabado y lavado.
+                    Combos tienen 10% de descuento sobre precios individuales.
+                  </td>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+
+          <div class="mt-4 text-center">
+            <a href="contacto.html" class="btn btn-dark px-5 py-2 me-3">Reservar Cita</a>
+            <a href="index.html" class="btn btn-outline-dark px-5 py-2">Volver al Inicio</a>
+          </div>
+
+        </div>
+        <!-- /TAB 2 -->
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="py-5">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-lg-4">
+          <img src="img/Logo_v2.png" alt="Borcelle" height="36" class="footer-logo mb-3">
+          <p class="small mb-0">
+            Barbería Premium con presencia en Medellín e Itagüí.
+            Tradición, estilo y precisión en cada corte.
+          </p>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="text-white text-uppercase small mb-3" style="letter-spacing:.12em;">Páginas</h6>
+          <ul class="list-unstyled small">
+            <li class="mb-1"><a href="index.html">Inicio</a></li>
+            <li class="mb-1"><a href="servicios.html">Servicios</a></li>
+            <li class="mb-1"><a href="contacto.html">Reservar</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h6 class="text-white text-uppercase small mb-3" style="letter-spacing:.12em;">Horarios</h6>
+          <ul class="list-unstyled small">
+            <li>Lun – Vie: 9:00 – 20:00</li>
+            <li>Sábado: 9:00 – 18:00</li>
+            <li>Domingo: 10:00 – 15:00</li>
+          </ul>
+        </div>
+        <div class="col-lg-3">
+          <h6 class="text-white text-uppercase small mb-3" style="letter-spacing:.12em;">Contacto</h6>
+          <ul class="list-unstyled small">
+            <li>info@borcelle.co</li>
+            <li>+57 310 000 0000</li>
+            <li>Itagüí, Antioquia</li>
+          </ul>
+        </div>
+      </div>
+      <hr class="footer-rule mt-5">
+      <p class="small text-center mb-0">© 2026 Borcelle Barbería Premium. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

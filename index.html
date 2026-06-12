@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Borcelle — Barbería Premium</title>
+  <link rel="icon" type="image/x-icon" href="img/favicon.ico">
+  <link rel="stylesheet" href="bootstrap.css" />
+  <link rel="stylesheet" href="custom.css" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="img/Logo_v2.png" alt="Borcelle Logo" height="40">
+      </a>
+      <button class="navbar-toggler" type="button"
+              data-bs-toggle="collapse" data-bs-target="#navbarMain"
+              aria-controls="navbarMain" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="servicios.html">Servicios &amp; Precios</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contacto.html">Reservar Cita</a>
+          </li>
+          <!-- Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="sedesDropdown"
+               role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Nuestras Sedes
+            </a>
+            <ul class="dropdown-menu dropdown-menu-dark" aria-labelledby="sedesDropdown">
+              <li><h6 class="dropdown-header">Elige tu sede</h6></li>
+              <li><a class="dropdown-item" href="#">El Poblado — Medellín</a></li>
+              <li><a class="dropdown-item" href="#">Laureles — Medellín</a></li>
+              <li><a class="dropdown-item" href="#">Centro — Itagüí</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><h6 class="dropdown-header">Elige tu barbero</h6></li>
+              <li><a class="dropdown-item" href="#">Miguel — Master Barber</a></li>
+              <li><a class="dropdown-item" href="#">Diego — Classic Cuts</a></li>
+              <li><a class="dropdown-item" href="#">Sebastián — Fade Specialist</a></li>
+            </ul>
+          </li>
+        </ul>
+        <!-- Buscador -->
+        <form class="d-flex" role="search">
+          <input class="form-control form-control-sm me-2" type="search"
+                 placeholder="Buscar servicio…" aria-label="Buscar">
+          <button class="btn btn-outline-light btn-sm" type="submit">Buscar</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+  <!-- /NAVBAR -->
+
+  <!-- ========== HERO ========== -->
+  <section class="hero-section">
+    <div class="container hero-content text-start">
+      <div class="row">
+        <div class="col-lg-7">
+          <p class="hero-eyebrow mb-3">Barbería Premium · Est. 2026</p>
+          <h1 class="hero-title mb-0">
+            El arte <strong>del buen corte</strong>
+          </h1>
+          <div class="gold-rule"></div>
+          <p class="hero-subtitle mb-4">
+            Donde la tradición barbera se encuentra con el estilo contemporáneo.
+            Cada visita, una experiencia de lujo.
+          </p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="contacto.html" class="btn btn-gold px-4 py-2">Reservar Cita</a>
+            <a href="servicios.html" class="btn btn-outline-light px-4 py-2">Ver Servicios</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- /HERO -->
+
+  <!-- ========== STRIP DE ESTADÍSTICAS ========== -->
+  <section class="dark-strip py-5">
+    <div class="container">
+      <div class="row text-center g-4">
+        <div class="col-6 col-md-3">
+          <div class="stat-number">8+</div>
+          <div class="stat-label mt-1">Años de experiencia</div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="stat-number">12K</div>
+          <div class="stat-label mt-1">Clientes satisfechos</div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="stat-number">6</div>
+          <div class="stat-label mt-1">Barberos expertos</div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="stat-number">3</div>
+          <div class="stat-label mt-1">Sedes en Antioquia</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GALERÍA / PRESENTACIÓN ========== -->
+  <section class="py-6 bg-cream" style="padding: 5rem 0;">
+    <div class="container">
+      <div class="row align-items-end mb-5">
+        <div class="col-lg-6">
+          <p class="section-eyebrow">Nuestra barbería</p>
+          <h2 class="section-title mt-1">
+            Espacios diseñados <strong>para caballeros</strong>
+          </h2>
+        </div>
+        <div class="col-lg-6 text-lg-end mt-3 mt-lg-0">
+          <p class="text-muted mb-0" style="max-width:360px; margin-left:auto;">
+            Ambientes únicos que combinan la estética clásica con el confort moderno.
+            Tu bienestar es nuestra prioridad.
+          </p>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <!-- Tarjeta 1 — grande -->
+        <div class="col-md-7">
+          <div class="barber-card card h-100 shadow-sm">
+            <img src="img/barberiaaa.jpg" alt="Interior Borcelle">
+            <div class="card-body">
+              <h5 class="card-title mb-1">Ambiente Premium</h5>
+              <p class="card-text small text-secondary">
+                Sillones de barbero de piel genuina, herramientas de alta gama
+                y una atmósfera que invita a relajarse.
+              </p>
+              <a href="servicios.html" class="btn btn-sm btn-outline-light mt-2">Descubrir servicios →</a>
+            </div>
+          </div>
+        </div>
+        <!-- Tarjeta 2 -->
+        <div class="col-md-5">
+          <div class="barber-card card h-100 shadow-sm">
+            <img src="img/animate_barber.jpg" alt="Barbero en acción"
+                 style="height:100%; min-height:280px; object-fit:cover;">
+            <div class="card-body">
+              <h5 class="card-title mb-1">Maestros del Oficio</h5>
+              <p class="card-text small text-secondary">
+                Barberos certificados con años de experiencia en cortes clásicos y tendencias actuales.
+              </p>
+              <a href="contacto.html" class="btn btn-sm btn-outline-light mt-2">Reservar ahora →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECCIÓN DROPDOWN SEDE/BARBERO (visible) ========== -->
+  <section class="py-5 bg-white">
+    <div class="container">
+      <div class="row justify-content-center text-center mb-5">
+        <div class="col-lg-6">
+          <p class="section-eyebrow">Agenda personalizada</p>
+          <h2 class="section-title mt-1">Elige tu <strong>sede y barbero</strong></h2>
+          <p class="text-muted">Selecciona la ubicación que te quede más cómoda y al profesional de tu preferencia.</p>
+        </div>
+      </div>
+      <div class="row justify-content-center g-3">
+        <div class="col-sm-auto">
+          <div class="dropdown">
+            <button class="btn btn-dark dropdown-toggle px-4" type="button"
+                    data-bs-toggle="dropdown" aria-expanded="false">
+              <img src="img/barber-pole.png" alt="" width="18" class="me-2">Seleccionar Sede
+            </button>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">El Poblado — Medellín</a></li>
+              <li><a class="dropdown-item" href="#">Laureles — Medellín</a></li>
+              <li><a class="dropdown-item" href="#">Centro — Itagüí</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-sm-auto">
+          <div class="dropdown">
+            <button class="btn btn-outline-dark dropdown-toggle px-4" type="button"
+                    data-bs-toggle="dropdown" aria-expanded="false">
+              Seleccionar Barbero
+            </button>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Miguel — Master Barber</a></li>
+              <li><a class="dropdown-item" href="#">Diego — Classic Cuts</a></li>
+              <li><a class="dropdown-item" href="#">Sebastián — Fade Specialist</a></li>
+              <li><a class="dropdown-item" href="#">Andrés — Beard Expert</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-sm-auto">
+          <a href="contacto.html" class="btn btn-gold px-4">Continuar →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA FINAL ========== -->
+  <section class="dark-strip py-5 text-center">
+    <div class="container">
+      <p class="section-eyebrow">Borcelle 2026</p>
+      <h2 class="text-white fw-light mt-1 mb-3">
+        Tu mejor versión comienza <strong>aquí</strong>
+      </h2>
+      <a href="contacto.html" class="btn btn-gold px-5 py-2 me-3">Reservar Cita</a>
+      <a href="servicios.html" class="btn btn-outline-light px-5 py-2">Ver Precios</a>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="py-5">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-lg-4">
+          <img src="img/Logo_v2.png" alt="Borcelle" height="36" class="footer-logo mb-3">
+          <p class="small mb-0">
+            Barbería Premium con presencia en Medellín e Itagüí.
+            Tradición, estilo y precisión en cada corte.
+          </p>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="text-white text-uppercase small mb-3" style="letter-spacing:.12em;">Páginas</h6>
+          <ul class="list-unstyled small">
+            <li class="mb-1"><a href="index.html">Inicio</a></li>
+            <li class="mb-1"><a href="servicios.html">Servicios</a></li>
+            <li class="mb-1"><a href="contacto.html">Reservar</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h6 class="text-white text-uppercase small mb-3" style="letter-spacing:.12em;">Horarios</h6>
+          <ul class="list-unstyled small">
+            <li>Lun – Vie: 9:00 – 20:00</li>
+            <li>Sábado: 9:00 – 18:00</li>
+            <li>Domingo: 10:00 – 15:00</li>
+          </ul>
+        </div>
+        <div class="col-lg-3">
+          <h6 class="text-white text-uppercase small mb-3" style="letter-spacing:.12em;">Contacto</h6>
+          <ul class="list-unstyled small">
+            <li>info@borcelle.co</li>
+            <li>+57 310 000 0000</li>
+            <li>Itagüí, Antioquia</li>
+          </ul>
+        </div>
+      </div>
+      <hr class="footer-rule mt-5">
+      <p class="small text-center mb-0">© 2026 Borcelle Barbería Premium. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
